@@ -1,0 +1,11 @@
+# Ignora tudo dentro de dados (incluindo subpastas)
+dados/*
+
+# Mantém o .gitkeep da pasta dados
+!dados/.gitkeep
+
+# Libera a pasta alunos_por_turma para que o Git leia a exceção interna,
+# mas ignora todos os arquivos gerados dentro dela, mantendo apenas o .gitkeep
+!dados/alunos_por_turma/
+dados/alunos_por_turma/*
+!dados/alunos_por_turma/.gitkeep
