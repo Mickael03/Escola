@@ -1,7 +1,11 @@
+# =========================
+# Diretório de dados
+# =========================
+
 # Ignora tudo dentro de dados (incluindo subpastas)
 dados/*
 
-# Mantém o .gitkeep da pasta dados
+# Mantém o marcador de pasta (.gitkeep)
 !dados/.gitkeep
 
 # Libera a pasta alunos_por_turma para que o Git leia a exceção interna,
@@ -9,3 +13,10 @@ dados/*
 !dados/alunos_por_turma/
 dados/alunos_por_turma/*
 !dados/alunos_por_turma/.gitkeep
+
+# ===============
+# Python
+# ===============
+
+# Ignora o Cache de compilação
+__pycache__/
